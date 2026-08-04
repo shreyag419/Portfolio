@@ -71,12 +71,12 @@ const Navbar = () => {
         </Link>
 
         {/* Desktop Nav */}
-        <ul className="hidden md:flex items-center gap-1.5 bg-white/[0.02] border border-white/[0.04] px-2 py-1.5 rounded-full backdrop-blur-md">
+        <ul className="hidden lg:flex items-center gap-2 bg-white/[0.02] border border-white/[0.04] px-3 py-2 rounded-full backdrop-blur-md">
           {sections.map((s) => (
             <li key={s.id}>
               <button
                 onClick={() => handleNav(s.id)}
-                className={`relative px-4 py-2 text-[0.8rem] font-medium rounded-full transition-all duration-300 cursor-pointer select-none ${
+                className={`relative px-4.5 py-2 text-[0.8rem] font-medium rounded-full transition-all duration-300 cursor-pointer select-none ${
                   isHome && activeId === s.id
                     ? 'text-[var(--text-primary)]'
                     : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
@@ -93,16 +93,6 @@ const Navbar = () => {
               </button>
             </li>
           ))}
-          <li className="h-4 w-[1px] bg-white/10 mx-1" />
-          <li>
-            <Link to="/projects" className={`px-4 py-2 text-[0.8rem] font-medium rounded-full transition-all duration-350 select-none ${
-              !isHome
-                ? 'text-[var(--text-primary)] bg-white/[0.06]'
-                : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
-            }`}>
-              Projects
-            </Link>
-          </li>
         </ul>
 
         {/* Resume + Mobile toggle */}
@@ -111,13 +101,13 @@ const Navbar = () => {
             href="/src/assets/Shreya Goel Resume (1).pdf"
             target="_blank"
             rel="noopener noreferrer"
-            className="hidden md:inline-flex btn-outline text-[0.78rem] py-2 px-5 hover:scale-[1.02] active:scale-[0.98] transition-all duration-200"
+            className="hidden lg:inline-flex btn-outline text-[0.78rem] py-2 px-5 hover:scale-[1.02] active:scale-[0.98] transition-all duration-200"
           >
             Resume
           </a>
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="md:hidden p-2.5 rounded-full border border-white/[0.04] bg-white/[0.02] text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-all active:scale-95"
+            className="lg:hidden p-2.5 rounded-full border border-white/[0.04] bg-white/[0.02] text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-all active:scale-95"
             aria-label={isOpen ? 'Close menu' : 'Open menu'}
           >
             {isOpen ? <HiOutlineX size={20} /> : <HiOutlineMenuAlt3 size={20} />}
@@ -133,7 +123,7 @@ const Navbar = () => {
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.3, ease: 'easeInOut' }}
-            className="md:hidden overflow-hidden bg-[rgba(9,9,11,0.96)] backdrop-blur-2xl border-b border-white/[0.04]"
+            className="lg:hidden overflow-hidden bg-[rgba(9,9,11,0.96)] backdrop-blur-2xl border-b border-white/[0.04]"
           >
             <div className="container py-6 flex flex-col gap-1.5 px-6">
               {sections.map((s, i) => (
@@ -152,9 +142,6 @@ const Navbar = () => {
                   {s.label}
                 </motion.button>
               ))}
-              <Link to="/projects" className="px-4 py-3 rounded-xl text-[0.92rem] font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-all">
-                All Projects
-              </Link>
               <div className="mt-4 pt-4 border-t border-white/5">
                 <a href="/src/assets/Shreya Goel Resume (1).pdf" target="_blank" rel="noopener noreferrer" className="btn-primary w-full text-center text-sm py-3 flex items-center justify-center">
                   Resume

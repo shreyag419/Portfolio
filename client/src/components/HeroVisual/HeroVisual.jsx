@@ -419,7 +419,7 @@ const HeroVisual = () => {
             Software Engineering Intern
           </p>
           <p className="text-[0.66rem] text-[var(--text-muted)] mt-1.5 font-mono tracking-wide">
-            Summer 2025
+            Summer 2026
           </p>
 
           <div className="absolute -bottom-6 -left-6 w-20 h-20 rounded-full bg-emerald-400 opacity-0 group-hover:opacity-[0.05] blur-3xl transition-opacity duration-500" />

@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { FaGithub, FaExternalLinkAlt, FaArrowLeft } from 'react-icons/fa';
+import { FaGithub, FaArrowLeft } from 'react-icons/fa';
 import { HiArrowLongRight, HiArrowLongDown } from 'react-icons/hi2';
 import { projectsData } from '../data/projects';
 
@@ -47,15 +47,7 @@ const ProjectCaseStudyCard = ({ project, index }) => (
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 text-xs font-semibold bg-white/[0.02] border border-white/[0.06] hover:border-white/15 px-4.5 py-2.5 rounded-full hover:bg-white/[0.05] transition-all"
             >
-              <FaGithub size={14} /> Repository
-            </a>
-            <a
-              href={project.live}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 text-xs font-semibold bg-white/[0.02] border border-white/[0.06] hover:border-white/15 px-4.5 py-2.5 rounded-full hover:bg-white/[0.05] transition-all"
-            >
-              <FaExternalLinkAlt size={11} /> Launch demo
+              <FaGithub size={14} /> GitHub Repository
             </a>
           </div>
         </div>
@@ -72,43 +64,21 @@ const ProjectCaseStudyCard = ({ project, index }) => (
 
       </div>
 
-      {/* Grid: Problem/Solution and Technical insights */}
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
-        {/* Left: Problem & Solution */}
-        <div className="p-6 rounded-xl bg-white/[0.005] border border-white/[0.03]">
-          <h3 className="font-mono text-[0.68rem] text-[var(--text-muted)] uppercase tracking-wider mb-3.5">// Problem & Approach</h3>
-          <div className="flex flex-col gap-4">
-            <div>
-              <span className="text-[0.62rem] font-mono text-[var(--accent-soft)] uppercase tracking-wider block mb-1">Critical Challenge:</span>
-              <p className="text-xs md:text-sm text-[var(--text-secondary)] leading-relaxed">
-                {project.problem}
-              </p>
-            </div>
-            <div className="border-t border-white/5 pt-3">
-              <span className="text-[0.62rem] font-mono text-[var(--accent-soft)] uppercase tracking-wider block mb-1">Our Strategy:</span>
-              <p className="text-xs md:text-sm text-[var(--text-secondary)] leading-relaxed">
-                {project.solution || project.approach}
-              </p>
-            </div>
+      {/* Grid: Key Features (Problem & Solution) */}
+      <div className="p-6 rounded-xl bg-white/[0.005] border border-white/[0.03] mb-8">
+        <h3 className="font-mono text-[0.68rem] text-[var(--text-muted)] uppercase tracking-wider mb-3.5">Key Features & Challenge</h3>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div>
+            <span className="text-[0.62rem] font-mono text-[var(--accent-soft)] uppercase tracking-wider block mb-1">The Challenge:</span>
+            <p className="text-xs md:text-sm text-[var(--text-secondary)] leading-relaxed">
+              {project.problem}
+            </p>
           </div>
-        </div>
-
-        {/* Right: Contribution & Technical Depth */}
-        <div className="p-6 rounded-xl bg-white/[0.005] border border-white/[0.03]">
-          <h3 className="font-mono text-[0.68rem] text-[var(--text-muted)] uppercase tracking-wider mb-3.5">// Engineering Role & Details</h3>
-          <div className="flex flex-col gap-4">
-            <div>
-              <span className="text-[0.62rem] font-mono text-[var(--accent-soft)] uppercase tracking-wider block mb-1">My Direct Contribution:</span>
-              <p className="text-xs md:text-sm text-[var(--text-secondary)] leading-relaxed">
-                {project.contribution || "Designed and implemented core components, setup frontend routing configurations, and managed mock integrations."}
-              </p>
-            </div>
-            <div className="border-t border-white/5 pt-3">
-              <span className="text-[0.62rem] font-mono text-[var(--accent-soft)] uppercase tracking-wider block mb-1">Why it is technically interesting:</span>
-              <p className="text-xs md:text-sm text-[var(--text-secondary)] leading-relaxed">
-                {project.whyInteresting}
-              </p>
-            </div>
+          <div className="border-t md:border-t-0 md:border-l border-white/5 pt-3 md:pt-0 md:pl-6">
+            <span className="text-[0.62rem] font-mono text-[var(--accent-soft)] uppercase tracking-wider block mb-1">The Solution:</span>
+            <p className="text-xs md:text-sm text-[var(--text-secondary)] leading-relaxed">
+              {project.solution || project.approach}
+            </p>
           </div>
         </div>
       </div>
@@ -116,7 +86,7 @@ const ProjectCaseStudyCard = ({ project, index }) => (
       {/* Workflow timeline pipeline */}
       <div className="p-5 rounded-xl bg-white/[0.01] border border-white/[0.03] mb-8">
         <h4 className="text-[0.66rem] font-mono text-[var(--text-muted)] uppercase tracking-wider block mb-4">
-          Pipeline Flow Sequence:
+          Workflow Pipeline Sequence:
         </h4>
         <div className="flex flex-col md:flex-row items-center justify-between gap-2.5">
           {project.workflow.map((item, idx) => {
@@ -182,12 +152,11 @@ const ProjectsPage = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.05, duration: 0.6 }}
         >
-          <p className="section-label">case studies</p>
           <h1 className="text-4xl md:text-5.5xl font-black tracking-tight mb-4" style={{ fontFamily: 'var(--font-heading)' }}>
-            Engineering Portfolios
+            Things I've built
           </h1>
           <p className="text-[var(--text-secondary)] text-base md:text-lg max-w-[620px] leading-relaxed">
-            Deep-dives into specific problems, architectures, workflows, and outcomes for the applications I have designed and deployed.
+            A collection of products that reflect my approach to problem solving, engineering, and thoughtful user experiences.
           </p>
         </motion.div>
 

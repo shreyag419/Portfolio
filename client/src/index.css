@@ -162,23 +162,6 @@ a {
   background-clip: text;
 }
 
-.section-label {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-family: var(--font-mono);
-  font-size: 0.8rem;
-  font-weight: 500;
-  letter-spacing: 0.06em;
-  color: var(--accent-soft);
-  margin-bottom: 1.5rem;
-}
-
-.section-label::before {
-  content: '//';
-  color: var(--text-muted);
-}
-
 .section-title {
   font-size: clamp(2.2rem, 5vw, 3.25rem);
   font-weight: 800;
@@ -356,6 +339,45 @@ textarea.input {
 .chip:hover {
   border-color: var(--border-hover);
   color: var(--text-primary);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px var(--accent-glow);
+}
+
+.tech-card {
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.025);
+}
+
+.tech-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  opacity: 0;
+  box-shadow: inset 0 0 0 1px var(--border-accent), 0 0 32px var(--accent-glow);
+  transition: opacity var(--duration-base) var(--ease);
+}
+
+.tech-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--border-accent);
+  background: linear-gradient(145deg, rgba(124, 58, 237, 0.07), rgba(255, 255, 255, 0.015));
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.3), 0 0 28px var(--accent-glow);
+}
+
+.tech-card:hover::after { opacity: 1; }
+
+.tech-chip {
+  padding: 0.55rem 0.65rem;
+  margin: -0.15rem -0.35rem;
+  border-radius: var(--radius-sm);
+  transition: color var(--duration-base) var(--ease), background var(--duration-base) var(--ease), box-shadow var(--duration-base) var(--ease);
+}
+
+.tech-chip:hover {
+  color: var(--accent-soft);
+  background: var(--accent-glow);
+  box-shadow: 0 7px 18px var(--accent-glow);
 }
 
 /* ============================================================

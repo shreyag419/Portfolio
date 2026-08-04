@@ -12,26 +12,33 @@ const Hero = () => {
   };
 
   return (
-    <section id="hero" className="relative min-h-[105vh] flex items-center overflow-hidden bg-dots pt-28 pb-20 md:py-0">
+    <section id="hero" className="relative min-h-[112vh] flex items-center overflow-hidden bg-dots pt-32 pb-28 md:py-0">
       {/* Gradient orbs */}
       <div className="orb orb-violet w-[700px] h-[700px] top-[-10%] right-[-10%] opacity-[0.06] blur-[120px]" />
       <div className="orb orb-purple w-[500px] h-[500px] bottom-[-5%] left-[-5%] opacity-[0.05] blur-[100px]" />
 
       <div className="container relative z-10 w-full">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-12 items-center min-h-[85vh]">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-14 items-center min-h-[96vh]">
           {/* Left — Copy */}
           <div className="lg:col-span-7 flex flex-col justify-center">
-            <motion.p
-              className="font-mono text-[0.8rem] text-[var(--text-muted)] tracking-widest uppercase mb-6"
+            <motion.div
+              className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full border border-white/[0.08] bg-white/[0.02] backdrop-blur-md mb-6 w-fit"
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
             >
-              {profile.name.toLowerCase()} — {profile.role.toLowerCase()}
-            </motion.p>
+              <span className="w-2 h-2 rounded-full bg-[var(--accent-soft)] animate-pulse" />
+              <span className="font-heading text-sm font-bold tracking-tight text-[var(--text-primary)]">
+                {profile.name}
+              </span>
+              <span className="text-xs text-white/20 select-none">|</span>
+              <span className="font-mono text-xs text-[var(--text-muted)] font-medium">
+                {profile.role}
+              </span>
+            </motion.div>
 
             <motion.h1
-              className="font-display text-[clamp(3.2rem,8vw,7rem)] leading-[1.02] tracking-[-0.03em] mb-8"
+              className="font-heading text-[clamp(2.5rem,5vw,4.8rem)] font-extrabold leading-[1.06] tracking-[-0.04em] mb-7"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.08 }}
@@ -39,7 +46,7 @@ const Hero = () => {
               Building software
               <br />
               that solves{' '}
-              <span className="text-[var(--accent-soft)]">real</span>
+              <span className="font-display text-[1.1em] text-[var(--accent-soft)]">real</span>
               <br />
               problems.
             </motion.h1>
@@ -54,7 +61,7 @@ const Hero = () => {
             </motion.p>
 
             <motion.div
-              className="flex flex-wrap items-center gap-5 mb-10"
+              className="flex flex-wrap items-center gap-5 mb-14"
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.24 }}
@@ -68,7 +75,7 @@ const Hero = () => {
             </motion.div>
 
             <motion.div
-              className="flex items-center gap-3.5 mb-16"
+              className="flex items-center gap-3.5 mb-20"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 0.5, delay: 0.35 }}

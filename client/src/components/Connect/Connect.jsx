@@ -62,14 +62,6 @@ const Connect = () => {
         
         {/* Section Header */}
         <div className="text-center mb-16 md:mb-20">
-          <motion.p
-            className="section-label justify-center"
-            initial={{ opacity: 0, y: 10 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-          >
-            contact
-          </motion.p>
           <motion.h2
             className="section-title text-center"
             initial={{ opacity: 0, y: 10 }}

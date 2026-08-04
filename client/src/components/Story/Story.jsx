@@ -11,14 +11,6 @@ const Story = () => {
 
         {/* Heading Section */}
         <div className="mb-16 md:mb-20">
-          <motion.p
-            className="section-label"
-            initial={{ opacity: 0, y: 10 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-          >
-            about
-          </motion.p>
           <motion.h2
             className="section-title"
             initial={{ opacity: 0, y: 10 }}
@@ -39,7 +31,7 @@ const Story = () => {
           </motion.p>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-20 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-24 items-start">
           {/* Text content */}
           <motion.div
             className="lg:col-span-7 order-2 lg:order-1"
@@ -49,12 +41,12 @@ const Story = () => {
             transition={{ delay: 0.05, duration: 0.6 }}
           >
             {/* Positioning quote */}
-            <blockquote className="font-display text-[clamp(1.8rem,3.8vw,2.5rem)] leading-[1.3] text-[var(--accent-soft)] italic mb-10 border-l-2 border-[var(--accent)] pl-6">
+            <blockquote className="font-display text-[clamp(1.35rem,2.8vw,1.95rem)] leading-[1.35] text-[var(--accent-soft)] italic mb-8 border-l-2 border-[var(--accent)] pl-6">
               "{profile.positioning}"
             </blockquote>
 
             {/* Bio */}
-            <div className="flex flex-col gap-6 mb-10 text-[var(--text-secondary)] text-base md:text-[1.05rem] leading-[1.8] max-w-[660px]">
+            <div className="flex flex-col gap-6 mb-10 text-[var(--text-secondary)] text-base md:text-[1.02rem] leading-[1.8] max-w-[580px]">
               {profile.bio.map((p, i) => (
                 <p key={i}>
                   {p}
@@ -80,7 +72,7 @@ const Story = () => {
             viewport={{ once: true }}
             transition={{ delay: 0.15, duration: 0.6 }}
           >
-            <div className="relative w-full max-w-[420px] group">
+            <div className="relative w-full max-w-[480px] group">
               {/* Outer decorative borders */}
               <div className="absolute -inset-4 rounded-3xl border border-white/[0.04] opacity-50 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
               
@@ -88,7 +80,7 @@ const Story = () => {
                 <img
                   src={pic}
                   alt="Shreya Goel"
-                  className="w-full aspect-[4/5] object-cover transition-transform duration-700 group-hover:scale-103"
+                  className="w-full aspect-[3/4] object-cover object-top transition-transform duration-700 group-hover:scale-102"
                   loading="lazy"
                 />
                 {/* Dark gradient overlay */}

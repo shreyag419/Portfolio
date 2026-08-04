@@ -25,14 +25,6 @@ const Recognition = () => {
         
         {/* Section Header */}
         <div className="mb-16 md:mb-20">
-          <motion.p
-            className="section-label"
-            initial={{ opacity: 0, y: 10 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-          >
-            recognition
-          </motion.p>
           <motion.h2
             className="section-title"
             initial={{ opacity: 0, y: 10 }}

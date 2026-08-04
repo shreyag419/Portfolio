@@ -1,7 +1,7 @@
 export const experienceData = [
   {
     id: 1,
-    period: 'Summer 2025',
+    period: 'Summer 2026',
     role: 'Software Engineering Intern',
     organization: 'HCL Technologies',
     type: 'internship',
