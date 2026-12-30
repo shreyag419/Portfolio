@@ -31,7 +31,7 @@ export const projectsData = [
       'Adaptive query weights balancing visual similarity against exact text matches',
       'Custom CLIP fine-tuning on domain-specific apparel attributes datasets'
     ],
-    github: 'https://github.com/shreyag419',
+    github: 'https://github.com/shreyag419/Visualfind',
     live: 'https://github.com/shreyag419',
     color: '#a78bfa'
   },
@@ -54,7 +54,7 @@ export const projectsData = [
       { step: 'Interactive Dashboard', desc: 'Live charts & allocations' }
     ],
     techStack: ['React', 'FastAPI', 'Python', 'XGBoost', 'Scikit-Learn', 'Recharts'],
-    github: 'https://github.com/shreyag419',
+    github: 'https://github.com/shreyag419/Quantpilot',
     live: 'https://github.com/shreyag419',
     color: '#67e8f9'
   },
@@ -77,7 +77,7 @@ export const projectsData = [
       { step: 'Offline Sync Queue', desc: 'Sync transactions when online' }
     ],
     techStack: ['React', 'REST APIs', 'Firebase', 'LocalForage', 'IndexedDB'],
-    github: 'https://github.com/shreyag419',
+    github: 'https://github.com/shreyag419/Krishinect',
     live: 'https://github.com/shreyag419',
     color: '#34d399'
   },
@@ -100,7 +100,7 @@ export const projectsData = [
       { step: 'Secure Record Portal', desc: 'Track history over time' }
     ],
     techStack: ['React', 'Firebase', 'Python', 'Gemini API', 'OCR Engine'],
-    github: 'https://github.com/shreyag419',
+    github: 'https://github.com/shreyag419/SwasthSetu',
     live: 'https://github.com/shreyag419',
     color: '#fbbf24'
   },
@@ -122,7 +122,7 @@ export const projectsData = [
       { step: 'Direct Microloan', desc: 'Secure loan options mapping' }
     ],
     techStack: ['React', 'Python', 'Flask', 'MongoDB', 'Scikit-Learn'],
-    github: 'https://github.com/shreyag419',
+    github: 'https://github.com/shreyag419/Rupeasy',
     live: 'https://github.com/shreyag419',
     color: '#f97316'
   }
